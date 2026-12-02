@@ -139,7 +139,7 @@ Promotion is blocked by measured speed, VRAM, MTP, and Reasoning regressions. Cu
 
 ## Remote Node candidate: RX9070XT
 
-- Node: `pc7600x / DESKTOP-LMB720F / 192.168.0.103 / AMD Radeon RX 9070 XT 16 GB`
+- Node: `pc9800x3d / DESKTOP-LMB720F / 192.168.0.103 / AMD Radeon RX 9070 XT 16 GB`
 - Runtime: LM Studio 0.4.21+2 / AMD ROCm 2.29.1; Vulkan 2.29.1 retained as fallback
 - Artifact: Jonathan `IQ4_XS`, 15,309,039,008 bytes, SHA-256 `53adc4bbed67044d662273356bbf3a50fdec667ac21bbf18d13e5815fbccc7f5`
 - API identifier: `qwen3.8-27b-uncensored-iq4xs-red`

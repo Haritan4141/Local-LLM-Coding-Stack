@@ -1,6 +1,6 @@
 # RX 9070 XT model loaders
 
-`pc7600x / DESKTOP-LMB720F / 192.168.0.103`を、MAINから利用するAMD LM Studio Remote Nodeとして管理します。
+`pc9800x3d / DESKTOP-LMB720F / 192.168.0.103`を、MAINから利用するAMD LM Studio Remote Nodeとして管理します。
 
 - GPU: AMD Radeon RX 9070 XT 16 GB (`gfx1201`)
 - Runtime: LM Studio llama.cpp AMD ROCm 2.29.1

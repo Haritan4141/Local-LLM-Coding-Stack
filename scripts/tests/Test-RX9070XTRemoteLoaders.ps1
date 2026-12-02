@@ -25,7 +25,7 @@ if ($failures.Count -eq 0) {
 
     $coreText = Get-Content -LiteralPath $core -Raw
     foreach ($pattern in @(
-        "`$SshAlias = 'pc7600x'",
+        "`$SshAlias = 'pc9800x3d'",
         "`$ExpectedHostname = 'DESKTOP-LMB720F'",
         "`$ExpectedIp = '192.168.0.103'",
         "`$ExpectedGpuName = 'AMD Radeon RX 9070 XT'",
